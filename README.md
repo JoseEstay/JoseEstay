@@ -1,19 +1,26 @@
-<h1 align="center">Hola mi nombre es Jose Estay</h1>
-<h3 align="center">Desarrollando mis habilidades para frontend como para backend. Con javascript y Java</h3>
+# José Estay
 
-- Actualmente estoy aprendiendo Full stack javascript y Java **javascript,java,react,git,github**
+Desarrollador backend junior. Construyo APIs con Node.js, NestJS y PostgreSQL. Vivo en Chile y busco trabajo remoto en español o en inglés.
 
-- 👨‍💻 Todos mis proyectos están disponible en : [https://github.com/JoseEstay?tab=repositories](https://github.com/JoseEstay?tab=repositories)
+**[Ver mi portafolio](https://joseestay.github.io)** | **[LinkedIn](https://www.linkedin.com/in/jose-estay/)**
 
-- 💬 APreguntame sobre **javasript,css, java,**
+[Portfolio in English](https://joseestay.github.io/en/) | [estayjose3@gmail.com](mailto:estayjose3@gmail.com)
 
-- 📫 Puedes contactarme por mi correo: **estayjose3@gmail.com**
+## Proyectos
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/jose-estay/?isSelfProfile=true" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/jose-estay?utm_source=share_via&utm_content=profile&utm_medium=member_android" height="30" width="40" /></a>
-<a href="https://instagram.com/@fido_7_4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@fido_7_4" height="30" width="40" /></a>
-</p>
+| Proyecto | Qué es | Hecho con |
+| --- | --- | --- |
+| [SEÑAL](https://github.com/JoseEstay/senal) | Juego de terror para navegador con un copiloto que te guía y te miente. [Jugar](https://senal-reto-4.amplify.app/) | JavaScript, Three.js, AWS Lambda, DynamoDB, Polly |
+| [Arena Go](https://github.com/JoseEstay/arena-go-1) | API para torneos de League of Legends y Valorant. En construcción. | TypeScript, NestJS, Prisma, Cloudflare Workers |
+| [Plantilla de NestJS](https://github.com/JoseEstay/nestjs-workers-d1-template) | Base para backends en Cloudflare, con login, tiempo real, archivos y pruebas. | TypeScript, NestJS, Prisma, Cloudflare D1 |
+| [BodegaYa](https://github.com/tkonigdeveloper/bodega_YA) | Inventario y marketplace para bodegas de barrio, en equipo de tres. | Node.js, Express, PostgreSQL, React |
+| [Visium](https://github.com/JoseEstay/visium-backend) | Sistema para ópticas, en equipo. Hice la receta en PDF y su envío por correo. | Java, Spring Boot, PostgreSQL, React |
+| [Pixel Backend](https://github.com/JoseEstay/Pixel_backend) | API REST para los productos y las categorías de una tienda. | Node.js, Express, PostgreSQL, Zod |
+| Team Picker | App Android para sortear equipos de fútbol y armar torneos. Código privado. | TypeScript, React Native, Expo, NestJS |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
+## Con qué trabajo
+
+- **Backend:** Node.js, NestJS, Express, Java con Spring Boot
+- **Datos:** PostgreSQL, DynamoDB, Cloudflare D1
+- **Nube:** AWS, Cloudflare Workers
+- **Frontend:** React, React Native

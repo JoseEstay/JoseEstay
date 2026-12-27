@@ -21,6 +21,6 @@ Desarrollador backend junior. Construyo APIs con Node.js, NestJS y PostgreSQL. V
 ## Con qué trabajo
 
 - **Backend:** Node.js, NestJS, Express, Java con Spring Boot
-- **Datos:** PostgreSQL, DynamoDB, Cloudflare D1
+- **Datos:** PostgreSQL, Prisma, DynamoDB, Cloudflare D1
 - **Nube:** AWS, Cloudflare Workers
 - **Frontend:** React, React Native
